@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokeSearch</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="./src/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>PokeSearch</h1>
+      <form id="pokemon-search-form">
+        <div class="actions">
+          <label for="pokemon-name-input">
+            <input
+              id="pokemon-name-input"
+              type="text"
+              placeholder="e.g. Bulbasaur"
+              required
+              autocomplete="name"
+            />
+          </label>
+          <button id="submit-btn" class="primary-btn">Search</button>
+        </div>
+        <span
+          id="error-message"
+          class="status error"
+          role="alert"
+          hidden
+        ></span>
+      </form>
+    </header>
+    <div id="pokemon-card-container" class="pokemon-card-container"></div>
+
+    <template id="pokemon-card-template">
+      <article class="pokemon-card">
+        <header class="card-header">
+          <span class="dex-id"></span>
+          <h2 class="pokemon-name"></h2>
+          <div class="types"></div>
+        </header>
+
+        <img src="" alt="" class="sprite" />
+
+        <dl class="measurements">
+          <div>
+            <dt>Height</dt>
+            <dd class="height"></dd>
+          </div>
+          <div>
+            <dt>Weight</dt>
+            <dd class="weight"></dd>
+          </div>
+        </dl>
+
+        <div class="stats">
+          <span>HP: <strong class="hp"></strong></span>
+          <span>ATK: <strong class="attack"></strong></span>
+          <span>DEF: <strong class="defense"></strong></span>
+        </div>
+
+        <div class="abilities">
+          <h3>Abilities</h3>
+          <ul class="abilities-list"></ul>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>
