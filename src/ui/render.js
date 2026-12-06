@@ -61,17 +61,17 @@ function buildCardElement(templateEl, pokemon) {
 
   const hpEl = instance.querySelector(".hp");
   if (hpEl) {
-    hpEl.textContent = String(pokemon.hp);
+    hpEl.textContent = pokemon.hp;
   }
 
   const attackEl = instance.querySelector(".attack");
   if (attackEl) {
-    attackEl.textContent = String(pokemon.attack);
+    attackEl.textContent = pokemon.attack;
   }
 
   const defenseEl = instance.querySelector(".defense");
   if (defenseEl) {
-    defenseEl.textContent = String(pokemon.defense);
+    defenseEl.textContent = pokemon.defense;
   }
 
   const abilitiesListEl = instance.querySelector(".abilities-list");
