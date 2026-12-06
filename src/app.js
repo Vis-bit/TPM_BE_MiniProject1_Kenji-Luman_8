@@ -3,6 +3,7 @@ import {
   normalizePokemonName,
   extractPokemonCardData,
   hasPokemonCard,
+  removePokemonCard,
 } from "./utils/helpers.js";
 import { fetchPokemonAsync, withButtonLoading } from "./utils/async.js";
 import { renderApp } from "./ui/render.js";
@@ -52,6 +53,12 @@ async function handleAddPokemon(rawInput) {
     });
   }
 
+  renderApp(listContainerEl, cardTemplateEl, errorEl, state);
+}
+
+function handleRemovePokemon(pokemonId) {
+  const nextCards = removePokemonCard(state.cards, pokemonId);
+  setState({ cards: nextCards, error: null });
   renderApp(listContainerEl, cardTemplateEl, errorEl, state);
 }
 

@@ -150,6 +150,7 @@ button:not([disabled]):hover {
 }
 
 .pokemon-card {
+  position: relative;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -296,6 +297,9 @@ button:not([disabled]):hover {
 .remove-card-btn {
   --bg-color: transparent;
   --border-color: var(--border);
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
   padding: 0.2rem 0.55rem;
   font-size: 1.15rem;
   line-height: 1;
