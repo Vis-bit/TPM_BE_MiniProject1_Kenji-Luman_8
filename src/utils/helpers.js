@@ -46,3 +46,7 @@ export function extractPokemonCardData(raw) {
 export function hasPokemonCard(cards, pokemonId) {
   return cards.some((card) => card.id === pokemonId);
 }
+
+export function removePokemonCard(cards, pokemonId) {
+  return cards.filter((card) => card.id !== pokemonId);
+}

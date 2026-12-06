@@ -19,6 +19,12 @@ function buildCardElement(templateEl, pokemon) {
     cardEl.dataset.pokemonId = String(pokemon.id);
   }
 
+  const removeBtnEl = instance.querySelector(".remove-card-btn");
+  if (removeBtnEl) {
+    removeBtnEl.dataset.pokemonId = String(pokemon.id);
+    removeBtnEl.setAttribute("aria-label", `Remove ${pokemon.name}`);
+  }
+
   const dexIdEl = instance.querySelector(".dex-id");
   if (dexIdEl) {
     dexIdEl.textContent = `#${String(pokemon.id).padStart(3, "0")}`;

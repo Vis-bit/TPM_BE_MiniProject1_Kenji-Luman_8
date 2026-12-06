@@ -63,4 +63,14 @@ formEl?.addEventListener("submit", (e) => {
   }
 });
 
+listContainerEl?.addEventListener("click", (e) => {
+  const removeBtn = e.target.closest(".remove-card-btn");
+  if (!removeBtn) return;
+
+  const pokemonId = Number(removeBtn.dataset.pokemonId);
+  if (!Number.isNaN(pokemonId)) {
+    handleRemovePokemon(pokemonId);
+  }
+});
+
 renderApp(listContainerEl, cardTemplateEl, errorEl, state);
