@@ -110,8 +110,6 @@ export function renderApp(container, templateEl, errorEl, state) {
     container.classList.remove("empty");
   }
 
-  container.setAttribute("aria-label", "Pokémon cards");
-
   for (const pokemon of state.cards) {
     container.appendChild(buildCardElement(templateEl, pokemon));
   }
